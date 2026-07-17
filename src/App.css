@@ -1,0 +1,10 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #f5f8ff 0%, #eef4ff 100%);
+}
+
+.page-content {
+  flex: 1;
+}

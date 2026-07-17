@@ -1,0 +1,118 @@
+.contact-page {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #09203f 0%, #2d70ff 100%);
+  color: white;
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 12px 30px rgba(9, 32, 63, 0.16);
+}
+
+.hero-banner h1 {
+  margin: 0.3rem 0 0.6rem;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #cfe0ff;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+}
+
+.inquiry-form,
+.campus-details {
+  background: #ffffff;
+  border: 1px solid #e5ebf5;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px rgba(7, 21, 42, 0.06);
+}
+
+.inquiry-form h2,
+.campus-details h2 {
+  margin-top: 0;
+  color: #08203f;
+}
+
+.inquiry-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #31415b;
+}
+
+.inquiry-form input,
+.inquiry-form textarea {
+  border: 1px solid #cad7f0;
+  border-radius: 12px;
+  padding: 0.8rem 0.9rem;
+  font: inherit;
+  background: #f8fbff;
+}
+
+.inquiry-form button {
+  border: none;
+  padding: 0.9rem 1.2rem;
+  border-radius: 999px;
+  background: #2d70ff;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.success-text {
+  margin-top: 0.8rem;
+  color: #1d7d3f;
+  font-weight: 600;
+}
+
+.detail-card {
+  background: #f4f8ff;
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.detail-card h3 {
+  margin: 0 0 0.3rem;
+  color: #10294e;
+}
+
+.detail-card p {
+  margin: 0;
+  color: #51627a;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-page {
+    padding: 1rem;
+  }
+
+  .hero-banner,
+  .inquiry-form,
+  .campus-details {
+    padding: 1rem;
+  }
+}

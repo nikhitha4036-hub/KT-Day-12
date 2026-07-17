@@ -1,0 +1,29 @@
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.2rem 2rem;
+  background: #07152a;
+  color: #eaf2ff;
+  box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.footer h3,
+.footer h4 {
+  margin: 0 0 0.4rem;
+}
+
+.footer p {
+  margin: 0.2rem 0;
+  color: #c2d3f7;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    flex-direction: column;
+    padding: 1rem;
+  }
+}
